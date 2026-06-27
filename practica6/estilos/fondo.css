@@ -1,0 +1,44 @@
+body{
+	background: url("../img/banana.jpg");
+}
+
+header, main, footer{
+	background: white;
+	width: 70%;
+	margin: 10px auto;
+	padding: 15px;
+	border-radius: 20px;
+}
+
+/*Centrar texto en header y footer*/
+
+header, footer{
+	text-align: center;
+}
+
+
+
+/*texto de caja main, justificado y con mayor interlineado*/
+
+
+main p{
+	text-align: justify;
+	line-height: 32px;
+}
+
+
+main:hover{
+	background: black;
+	color:palevioletred;
+}
+
+header:hover{
+	background: pink;
+	color: celeste;
+}
+
+
+footer:hover{
+	background: darkmagenta;
+	color: black;
+}
